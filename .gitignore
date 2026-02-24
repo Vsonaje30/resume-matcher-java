@@ -1,0 +1,19 @@
+# Compiled Java classes
+*.class
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Maven build folder
+target/
+
+# IDE Settings
+.idea/
+.vscode/
+*.iml
+
+# Sensitive Data
+.env
+api_key.txt
